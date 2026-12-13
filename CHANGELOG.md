@@ -1,5 +1,11 @@
 # changelog
 
+## v3.0 (2026 12 13)
+
+#### changes
+
+- add new themes: 'hollow_dark' and 'hollow_light'.
+
 ## v2.2 (2026 11 09)
 
 #### changes

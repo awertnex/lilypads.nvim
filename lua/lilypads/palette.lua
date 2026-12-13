@@ -230,4 +230,32 @@ M.oceans_light_dead = {
     hi_radium = "#101010"
 }
 
+M.hollow_dark = {
+    base = "#348031",
+    visual = "#2c521c",
+    habitable = "#97b994",
+    dry0 = "#807a26",
+    dry1 = "#8e995c",
+    thirsty = "#afccb1",
+    mossy = "#5a802c",
+    dead = "#4a4d4d",
+    lo_radium = "#a2de89",
+    radium = "#a4ed74",
+    hi_radium = "#65ff00",
+}
+
+M.hollow_light = {
+    base = "#317a2f",
+    visual = "#c0d7be",
+    habitable = "#6f9263",
+    dry0 = "#64601e",
+    dry1 = "#767f4c",
+    thirsty = "#647565",
+    mossy = "#5a802c",
+    dead = "#979d9d",
+    lo_radium = "#8bb679",
+    radium = "#296800",
+    hi_radium = "#0b1d00"
+}
+
 return M
