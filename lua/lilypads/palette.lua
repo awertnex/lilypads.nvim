@@ -39,9 +39,9 @@ M.text_dark = {
 
 M.text_light = {
     base = "#5a5a5a",
-    base_alt = "#757575",
-    light = "#bcbcbc",
-    light_alt = "#ececec",
+    base_alt = "#363636",
+    light = "#5a5a5a",
+    light_alt = "#363636",
     line_nu = "#788085",
     link = "#0e9094",
 
@@ -228,6 +228,34 @@ M.oceans_light_dead = {
     lo_radium = "#b2b5b6",
     radium = "#147b7f",
     hi_radium = "#101010"
+}
+
+M.hollow_dark = {
+    base = M.text_dark.base,
+    visual = M.nature_dark_dead.visual,
+    habitable = M.text_dark.base,
+    dry0 = M.text_dark.base,
+    dry1 = M.text_dark.base,
+    thirsty = M.text_dark.base,
+    mossy = M.nature_dark_dead.mossy,
+    dead = M.nature_dark_dead.dead,
+    lo_radium = M.nature_dark_dead.lo_radium,
+    radium = M.text_dark.base_alt,
+    hi_radium = M.nature_dark_dead.hi_radium,
+}
+
+M.hollow_light = {
+    base = M.text_light.base,
+    visual = M.nature_light_dead.visual,
+    habitable = M.text_light.base,
+    dry0 = M.text_light.base,
+    dry1 = M.text_light.base,
+    thirsty = M.text_light.base,
+    mossy = M.nature_light_dead.mossy,
+    dead = M.nature_light_dead.dead,
+    lo_radium = M.nature_light_dead.lo_radium,
+    radium = M.text_light.base_alt,
+    hi_radium = M.nature_light_dead.hi_radium,
 }
 
 return M
