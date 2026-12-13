@@ -39,9 +39,9 @@ M.text_dark = {
 
 M.text_light = {
     base = "#5a5a5a",
-    base_alt = "#757575",
-    light = "#bcbcbc",
-    light_alt = "#ececec",
+    base_alt = "#363636",
+    light = "#5a5a5a",
+    light_alt = "#363636",
     line_nu = "#788085",
     link = "#0e9094",
 
@@ -231,31 +231,31 @@ M.oceans_light_dead = {
 }
 
 M.hollow_dark = {
-    base = "#348031",
-    visual = "#2c521c",
-    habitable = "#97b994",
-    dry0 = "#807a26",
-    dry1 = "#8e995c",
-    thirsty = "#afccb1",
-    mossy = "#5a802c",
-    dead = "#4a4d4d",
-    lo_radium = "#a2de89",
-    radium = "#a4ed74",
-    hi_radium = "#65ff00",
+    base = M.text_dark.base,
+    visual = M.nature_dark_dead.visual,
+    habitable = M.text_dark.base,
+    dry0 = M.text_dark.base,
+    dry1 = M.text_dark.base,
+    thirsty = M.text_dark.base,
+    mossy = M.nature_dark_dead.mossy,
+    dead = M.nature_dark_dead.dead,
+    lo_radium = M.nature_dark_dead.lo_radium,
+    radium = M.text_dark.base_alt,
+    hi_radium = M.nature_dark_dead.hi_radium,
 }
 
 M.hollow_light = {
-    base = "#317a2f",
-    visual = "#c0d7be",
-    habitable = "#6f9263",
-    dry0 = "#64601e",
-    dry1 = "#767f4c",
-    thirsty = "#647565",
-    mossy = "#5a802c",
-    dead = "#979d9d",
-    lo_radium = "#8bb679",
-    radium = "#296800",
-    hi_radium = "#0b1d00"
+    base = M.text_light.base,
+    visual = M.nature_light_dead.visual,
+    habitable = M.text_light.base,
+    dry0 = M.text_light.base,
+    dry1 = M.text_light.base,
+    thirsty = M.text_light.base,
+    mossy = M.nature_light_dead.mossy,
+    dead = M.nature_light_dead.dead,
+    lo_radium = M.nature_light_dead.lo_radium,
+    radium = M.text_light.base_alt,
+    hi_radium = M.nature_light_dead.hi_radium,
 }
 
 return M

@@ -1,4 +1,4 @@
-# Lilypads.Nvim
+# Lilypads.Nvim - v3.0
 
 **a colorscheme family for NeoVim with minimal coloring, written in lua.**
 

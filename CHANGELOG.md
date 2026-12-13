@@ -5,6 +5,8 @@
 #### changes
 
 - add new themes: 'hollow_dark' and 'hollow_light'.
+- change `M.text_light.base_alt` to be darker than `M.text_light.base` instead
+  of brighter.
 
 ## v2.2 (2026 11 09)
 
